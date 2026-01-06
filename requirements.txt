@@ -6,4 +6,3 @@ pandas
 shapely
 fiona
 pyproj
-CustomIcon
